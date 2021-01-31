@@ -6,3 +6,4 @@ Currently, supported data source types are ESRI shapefiles.
 
 Map projections supported are Mercator, Mollweide, Equirectangular, and Azimuthal.
 
+[[examples/mercator.png]]
