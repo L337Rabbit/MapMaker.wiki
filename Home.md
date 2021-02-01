@@ -16,6 +16,6 @@ Map projections supported are Mercator, Mollweide, Equirectangular, and Azimutha
 
 ![Example Equirectangular Projection](https://github.com/L337Rabbit/MapMaker/blob/master/examples/equirectangular.png)
 
-![Example Orthographic Projection](https://github.com/L337Rabbit/MapMaker/blob/master/examples/azimuthal.png)
+![Example Orthographic Projection](https://github.com/L337Rabbit/MapMaker/blob/master/examples/orthographic.png)
 
 ![Example Natural Earth Projection](https://github.com/L337Rabbit/MapMaker/blob/master/examples/azimuthal.png)
